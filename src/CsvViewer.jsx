@@ -227,7 +227,6 @@ export default function CsvViewer() {
                       style={{
                         textAlign: "left",
                         padding: "8px 10px",
-                        borderBottom: "1px solid #0c0505ff",
                         fontWeight: 600,
                         whiteSpace: "nowrap",
                         background: "#cfd8dc",
@@ -244,7 +243,7 @@ export default function CsvViewer() {
                       key={col}
                       style={{
                         padding: "4px 6px",
-                        borderBottom: "1px solid #181111ff",
+
                         background: "#fff",
                         borderRight: "1px solid #181111ff",
                       }}
