@@ -11,22 +11,10 @@ npm install
 npm install papaparse
 ```
 
-Copy `CsvViewer.jsx` into `src/`, then in `src/App.jsx`:
-
-```jsx
-import CsvViewer from "./CsvViewer";
-
-function App() {
-  return <CsvViewer />;
-}
-
-export default App;
-```
 
 Run it:
-
 ```
-npm run dev
+npm start
 ```
 
 ## What it does
@@ -36,6 +24,7 @@ npm run dev
 - Shows every row in a table with a filter input under each column header
 - Filters are case-insensitive substring matches, combined with AND across columns
 - Built and tested for 1,000-1,500 rows — no pagination or virtualization needed at that scale
+
 
 ## Limits
 
